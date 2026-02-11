@@ -1,0 +1,3 @@
+https://akamai-apigateway-stg-warp3pl.tesla.com
+https://apf-api.eng.vn.cloud.tesla.com
+https://media-server-api.prd.vn.cloud.tesla.com

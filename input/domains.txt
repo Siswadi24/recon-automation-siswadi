@@ -1,0 +1,5 @@
+example.com
+iana.org
+tesla.com
+hackthebox.com
+openai.com
