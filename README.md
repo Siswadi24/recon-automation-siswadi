@@ -33,12 +33,24 @@ Tujuan utama project ini adalah memahami bagaimana membangun automation dan mema
 
 
 ```
-recon-automation/
-├── recon.sh          # Script utama
-├── subdomains.txt    # Output subdomain
-├── live_hosts.txt    # Output host hidup
-├── errors.log        # Log error
-└── README.md         # Dokumentasi
+RECON-AUTOMATION-SISWADI/
+├── gambar/
+│   ├── allDomains.png
+│   ├── live.png
+│   └── progress.png
+├── input/
+│   └── domains.txt
+├── logs/
+│   ├── errors.log
+│   └── progress.log
+├── output/
+│   ├── all-subdomains.txt
+│   └── live.txt
+├── scripts/
+│   └── recon-auto.sh
+├── README.md
+└── resume.cfg
+
 ```
 
 ---
@@ -81,9 +93,11 @@ recon-automation/
 [+] [2026-02-11 22:24:20] Checking live hosts with httpx
 [+] [2026-02-11 22:25:29] Total live hosts: 3
 [+] [2026-02-11 22:25:29] Recon finished
+```
 
+---
 
-## 📜 Contoh Output
+## 📜 Contoh Output Gambar
 
 ### Progress Log
 ![Progress Log](gambar/progress.png)
